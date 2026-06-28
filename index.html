@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Student Task Manager</h1>
+</header>
+
+
+<div class="container">
+
+    <section class="form-box">
+
+        <h2>Add Student Task</h2>
+
+        <input type="text" id="studentName" placeholder="Student Name">
+
+        <input type="email" id="email" placeholder="Email">
+
+        <input type="text" id="task" placeholder="Enter Task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <section class="task-box">
+
+        <h2>Tasks List</h2>
+
+        <ul id="taskList">
+
+        </ul>
+
+    </section>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
